@@ -11,7 +11,7 @@ OakPlayer 是一款适用于 **Windows x64** 和 **macOS 13 及以上版本** �
 | --- | --- | ---: |
 | Windows x64 | [Installer / 安装版 (EXE)](https://github.com/RayVVL/OakPlayer/releases/download/v1.0.0-alpha/oak-player-setup-windows-x64.exe) | 37.62 MiB |
 | Windows x64 | [Portable / 便携版 (ZIP)](https://github.com/RayVVL/OakPlayer/releases/download/v1.0.0-alpha/oak-player-windows-x64.zip) | 50.45 MiB |
-| macOS 13+ · Intel & Apple Silicon | [Universal / 通用版 (DMG)](https://github.com/RayVVL/OakPlayer/releases/download/v1.0.0-alpha/OakPlayer-macOS-unsigned.dmg) | 74.77 MiB |
+| macOS 13+ · Intel & Apple Silicon | [Universal / 通用版 (DMG)](https://github.com/RayVVL/OakPlayer/releases/download/v1.0.0-alpha/OakPlayer-macOS-unsigned.dmg) | 74.78 MiB |
 
 This preview is for testing. The Windows installer and macOS app are unsigned.  
 此预览版用于测试。Windows 安装程序和 macOS 应用均未签名。
